@@ -1,0 +1,14 @@
+{
+  "id": "io.github.sxm081115.sx-leaderboard",
+  "name": "SX排行榜",
+  "version": "1.0.6",
+  "author": "SXM",
+  "website": "https://github.com/SXM081115",
+  "description": "v4_OLD 旧宿主兼容版。激活《一起来倒管》，加密同步排位战绩，查看历史、周榜、月榜和总榜。",
+  "entry": "sx_leaderboard.wasm",
+  "icon": "icon.png",
+  "wasi_version": 2,
+  "api_level": 3,
+  "permissions": ["network", "device", "interconnect", "register_interconnect_recv", "timer"],
+  "additional_files": []
+}
