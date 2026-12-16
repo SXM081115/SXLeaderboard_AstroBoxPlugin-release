@@ -1,10 +1,10 @@
 {
   "id": "io.github.sxm081115.sx-leaderboard",
   "name": "SX排行榜",
-  "version": "1.0.7",
+  "version": "1.0.8",
   "author": "SXM",
   "website": "https://github.com/SXM081115",
-  "description": "无需激活即可查看《一起来倒管》周榜、月榜和总榜。激活后可开启加密同步、设置昵称并查看个人战绩。",
+  "description": "无需激活即可查看《一起来倒管》和《人从众》周榜、月榜和总榜。激活后可开启加密同步、设置昵称并查看个人战绩。",
   "entry": "sx_leaderboard.wasm",
   "icon": "icon.png",
   "wasi_version": 2,
